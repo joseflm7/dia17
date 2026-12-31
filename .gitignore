@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.sqlite3*
+*.llave
+web/node_modules/
+web/dist/
+dist/
+build/
+*.spec
+.pytest_cache/
